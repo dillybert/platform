@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1084561370056",
+    "project_id": "platform-opshub",
+    "storage_bucket": "platform-opshub.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1084561370056:android:8959e1b6065160e7be6efd",
+        "android_client_info": {
+          "package_name": "com.platform"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUZVH8CUpVmILzGoQipe_7p8oKBhux8Pc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
